@@ -1,3 +1,4 @@
+import { ThemeProvider } from './context/ThemeContext';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -11,7 +12,7 @@ import Footer from './components/Footer';
 
 function App() {
   return (
-    <>
+    <ThemeProvider>
       {/* Animated gradient background */}
       <div className="gradient-bg" aria-hidden="true">
         <div className="gradient-orb gradient-orb-1" />
@@ -36,7 +37,7 @@ function App() {
 
       {/* Footer */}
       <Footer />
-    </>
+    </ThemeProvider>
   );
 }
 
