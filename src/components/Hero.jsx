@@ -133,7 +133,7 @@ export default function Hero() {
           </a>
           <a
             href={personalInfo.resumePath}
-            download
+            download={personalInfo.resumePath.split('/').pop()}
             className="btn-secondary"
             aria-label="Download Resume (PDF)"
           >

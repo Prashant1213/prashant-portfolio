@@ -13,7 +13,7 @@ export const personalInfo = {
   linkedIn: "https://linkedin.com/in/prashant-patole",
   github: "https://github.com/Prashant1213",
   leetcode: "https://leetcode.com/u/prashantpatole1212/",
-  resumePath: "/PrashantCV.pdf",
+  resumePath: "/PrashantPatole_Resume.pdf",
 };
 
 export const heroData = {
